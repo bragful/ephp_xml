@@ -2,6 +2,11 @@
 
 # ePHP XML #
 
+> [!WARNING]
+> **This project is deprecated and archived.**
+>
+> `ephp_xml` is no longer maintained (along with `ePHP`). Please see **[PinchPi](https://github.com/altenwald/pinchpi)** ([Hex](https://hex.pm/packages/pinchpi)).
+
 Copyright (c) 2017 Altenwald Solutions, S.L.
 
 __Authors:__ "Manuel Rubio" ([`manuel@altenwald.com`](mailto:manuel@altenwald.com)).
